@@ -1,0 +1,31 @@
+- Report data provenance; each line maps a reported numerical result to its tracked source.
+- Text held-out test size, calibrated accuracy/F1/ROC-AUC, confusion matrix, calibration Brier scores: results/metrics/nlp_metrics.json, data.test_rows and selected_model.calibrated_metrics.
+- Text model comparison and DistilBERT binary/category F1: results/metrics/nlp_metrics.json, comparison_test_metrics, transformer.binary_metrics and category_head.
+- URL held-out test size, accuracy/precision/recall/F1/ROC-AUC/PR-AUC, confusion, calibration scores: results/metrics/url_metrics.json, selected.
+- Image training/validation/seen-generator/held-generator sample counts and metrics, per-generator outcomes, thresholds and robustness: results/metrics/image_metrics.json.
+- Risk fusion scenario size/class balance and comparative metrics: results/metrics/risk_fusion_metrics.json.
+- Screenshot fixture count, CER/WER, URL extraction and per-quality values: results/metrics/screenshot_pipeline_metrics.json.
+- End-to-end case count, completion, confusion matrix, accuracy/F1/latency: results/metrics/e2e_metrics.json; per-case outcomes: results/tables/e2e_results.csv.
+- Endpoint p50/p95, concurrency, throughput, memory, CPU/GPU: results/metrics/performance.json.
+- Accessibility audit score: results/metrics/lighthouse_accessibility.json, categories.accessibility.score.
+- Functional test execution results: results/tables/test_cases.csv; security outcomes: results/metrics/security.json.
+- Text, URL and image corpus sizes, source counts and checksums: results/tables/dataset_summary.csv and docs/DATASETS.md.
+- dataset_summary.csv: results/tables/dataset_summary.csv
+- e2e_metrics.json: results/metrics/e2e_metrics.json
+- e2e_results.csv: results/tables/e2e_results.csv
+- environment.json: results/metrics/environment.json
+- image_metrics.json: results/metrics/image_metrics.json
+- image_model_comparison.csv: results/tables/image_model_comparison.csv
+- image_per_generator.csv: results/tables/image_per_generator.csv
+- image_robustness.csv: results/tables/image_robustness.csv
+- lighthouse_accessibility.json: results/metrics/lighthouse_accessibility.json
+- nlp_metrics.json: results/metrics/nlp_metrics.json
+- nlp_model_comparison.csv: results/tables/nlp_model_comparison.csv
+- performance.json: results/metrics/performance.json
+- risk_fusion_comparison.csv: results/tables/risk_fusion_comparison.csv
+- risk_fusion_metrics.json: results/metrics/risk_fusion_metrics.json
+- screenshot_pipeline_metrics.json: results/metrics/screenshot_pipeline_metrics.json
+- security.json: results/metrics/security.json
+- test_cases.csv: results/tables/test_cases.csv
+- url_metrics.json: results/metrics/url_metrics.json
+- url_model_comparison.csv: results/tables/url_model_comparison.csv

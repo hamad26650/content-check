@@ -1,0 +1,140 @@
+{
+  "base_url": "http://127.0.0.1:8000",
+  "test_environment": {
+    "platform": "Windows-10-10.0.26200-SP0",
+    "logical_cpu_count": 8,
+    "physical_cpu_count": 4,
+    "gpu_available": false,
+    "gpu_name": null
+  },
+  "server_memory_mb": {
+    "before_measurements": 642.13,
+    "after_measurements": 842.82,
+    "measurement": "RSS summed over matching local Uvicorn process tree via psutil."
+  },
+  "endpoints": {
+    "GET /api/v1/health": {
+      "sample_count": 5,
+      "http_status_counts": {
+        "200": 5
+      },
+      "p50_ms": 10.28,
+      "p95_ms": 16.94,
+      "mean_ms": 11.82,
+      "all_successful": true
+    },
+    "GET /api/v1/models": {
+      "sample_count": 5,
+      "http_status_counts": {
+        "200": 5
+      },
+      "p50_ms": 11.44,
+      "p95_ms": 14.71,
+      "mean_ms": 10.9,
+      "all_successful": true
+    },
+    "POST /api/v1/analyze/text": {
+      "sample_count": 5,
+      "http_status_counts": {
+        "200": 5
+      },
+      "p50_ms": 26.23,
+      "p95_ms": 44.43,
+      "mean_ms": 30.69,
+      "all_successful": true
+    },
+    "POST /api/v1/analyze/email": {
+      "sample_count": 5,
+      "http_status_counts": {
+        "200": 5
+      },
+      "p50_ms": 45.16,
+      "p95_ms": 68.46,
+      "mean_ms": 48.82,
+      "all_successful": true
+    },
+    "POST /api/v1/analyze/url": {
+      "sample_count": 5,
+      "http_status_counts": {
+        "200": 5
+      },
+      "p50_ms": 20.97,
+      "p95_ms": 25.86,
+      "mean_ms": 20.97,
+      "all_successful": true
+    },
+    "POST /api/v1/analyze/image": {
+      "sample_count": 5,
+      "http_status_counts": {
+        "200": 5
+      },
+      "p50_ms": 389.4,
+      "p95_ms": 433.3,
+      "mean_ms": 379.62,
+      "all_successful": true
+    },
+    "POST /api/v1/analyze/screenshot": {
+      "sample_count": 5,
+      "http_status_counts": {
+        "200": 5
+      },
+      "p50_ms": 1920.67,
+      "p95_ms": 2788.09,
+      "mean_ms": 2094.17,
+      "all_successful": true
+    },
+    "POST /api/v1/analyze/combined": {
+      "sample_count": 5,
+      "http_status_counts": {
+        "200": 5
+      },
+      "p50_ms": 2495.8,
+      "p95_ms": 3010.94,
+      "mean_ms": 2522.7,
+      "all_successful": true
+    },
+    "POST /api/v1/report/pdf": {
+      "sample_count": 5,
+      "http_status_counts": {
+        "200": 5
+      },
+      "p50_ms": 23.83,
+      "p95_ms": 73.34,
+      "mean_ms": 34.5,
+      "all_successful": true
+    }
+  },
+  "concurrency": {
+    "10": {
+      "simultaneous_users": 10,
+      "request_count": 20,
+      "successful_requests": 20,
+      "failed_requests": 0,
+      "elapsed_seconds": 0.7741,
+      "throughput_requests_per_second": 25.84,
+      "p50_ms": 306.99,
+      "p95_ms": 467.15,
+      "status_counts": {
+        "200": 20
+      }
+    },
+    "50": {
+      "simultaneous_users": 50,
+      "request_count": 50,
+      "successful_requests": 50,
+      "failed_requests": 0,
+      "elapsed_seconds": 1.9615,
+      "throughput_requests_per_second": 25.49,
+      "p50_ms": 1533.95,
+      "p95_ms": 1846.95,
+      "status_counts": {
+        "200": 50
+      }
+    }
+  },
+  "notes": [
+    "Loopback measurements on one local API service; not a remote or multi-worker benchmark.",
+    "Concurrency workload uses the URL endpoint. Endpoint latencies use five requests per route.",
+    "GPU comparison is unavailable when no CUDA device is detected; CPU is the observed inference path."
+  ]
+}

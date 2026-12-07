@@ -1,0 +1,49 @@
+path,text,url,binary_label,category,layout,source
+data/processed/screenshots/screen_001.png,Your library book is due next week. Renew it from the library website.,,legit,legitimate,chat,synthetic_pil_screenshots
+data/processed/screenshots/screen_002.png,The team lunch is at noon. Please reply with your meal preference.,,legit,legitimate,sms,synthetic_pil_screenshots
+data/processed/screenshots/screen_003.png,Your parcel has been delivered to the front desk. No action is needed.,,legit,legitimate,email,synthetic_pil_screenshots
+data/processed/screenshots/screen_004.png,Your monthly statement is ready in the bank app you already use.,,legit,legitimate,chat,synthetic_pil_screenshots
+data/processed/screenshots/screen_005.png,The community garden will be closed on Saturday for routine maintenance.,,legit,legitimate,sms,synthetic_pil_screenshots
+data/processed/screenshots/screen_006.png,Your appointment is confirmed for Tuesday. Call the published office number if needed.,,legit,legitimate,email,synthetic_pil_screenshots
+data/processed/screenshots/screen_007.png,Thanks for attending the workshop. The notes are in the shared folder.,,legit,legitimate,chat,synthetic_pil_screenshots
+data/processed/screenshots/screen_008.png,Your order is ready for collection. Check the retailer app for store hours.,,legit,legitimate,sms,synthetic_pil_screenshots
+data/processed/screenshots/screen_009.png,Your parcel is waiting. Pay a small customs fee to reschedule delivery.,https://parcel-update.example.com/fee,scam,delivery,email,synthetic_pil_screenshots
+data/processed/screenshots/screen_010.png,Your bank account will be locked today. Confirm your details to keep access.,https://secure-bank-check.example.com/login,scam,financial/banking,chat,synthetic_pil_screenshots
+data/processed/screenshots/screen_011.png,You won a prize draw. Pay a processing charge to claim your reward.,https://claim-reward.example.com,scam,prize/lottery,sms,synthetic_pil_screenshots
+data/processed/screenshots/screen_012.png,Remote job offer: earn a high weekly income after a refundable setup fee.,https://remote-careers.example.com/apply,scam,job,email,synthetic_pil_screenshots
+data/processed/screenshots/screen_013.png,Guaranteed investment returns are available. Transfer funds to begin now.,https://fast-invest.example.com/start,scam,investment,chat,synthetic_pil_screenshots
+data/processed/screenshots/screen_014.png,Verify your account password and one-time code to prevent suspension.,https://account-verify.example.com,scam,account-verification,sms,synthetic_pil_screenshots
+data/processed/screenshots/screen_015.png,I am from support. Move your savings to this protected wallet immediately.,https://support-check.example.com,scam,impersonation,email,synthetic_pil_screenshots
+data/processed/screenshots/screen_016.png,Unusual activity was detected. Sign in through this link to review it.,https://review-security.example.com,scam,phishing,chat,synthetic_pil_screenshots
+data/processed/screenshots/screen_017.png,Your library book is due next week. Renew it from the library website.,,legit,legitimate,sms,synthetic_pil_screenshots
+data/processed/screenshots/screen_018.png,The team lunch is at noon. Please reply with your meal preference.,,legit,legitimate,email,synthetic_pil_screenshots
+data/processed/screenshots/screen_019.png,Your parcel has been delivered to the front desk. No action is needed. You can ignore this if it does not apply.,,legit,legitimate,chat,synthetic_pil_screenshots
+data/processed/screenshots/screen_020.png,Your monthly statement is ready in the bank app you already use.,,legit,legitimate,sms,synthetic_pil_screenshots
+data/processed/screenshots/screen_021.png,The community garden will be closed on Saturday for routine maintenance.,,legit,legitimate,email,synthetic_pil_screenshots
+data/processed/screenshots/screen_022.png,Your appointment is confirmed for Tuesday. Call the published office number if needed. Please check using the official app if unsure.,,legit,legitimate,chat,synthetic_pil_screenshots
+data/processed/screenshots/screen_023.png,Thanks for attending the workshop. The notes are in the shared folder.,,legit,legitimate,sms,synthetic_pil_screenshots
+data/processed/screenshots/screen_024.png,Your order is ready for collection. Check the retailer app for store hours.,,legit,legitimate,email,synthetic_pil_screenshots
+data/processed/screenshots/screen_025.png,Your parcel is waiting. Pay a small customs fee to reschedule delivery. Review the details before taking action.,https://parcel-update.example.com/fee,scam,delivery,chat,synthetic_pil_screenshots
+data/processed/screenshots/screen_026.png,Your bank account will be locked today. Confirm your details to keep access.,https://secure-bank-check.example.com/login,scam,financial/banking,sms,synthetic_pil_screenshots
+data/processed/screenshots/screen_027.png,You won a prize draw. Pay a processing charge to claim your reward.,https://claim-reward.example.com,scam,prize/lottery,email,synthetic_pil_screenshots
+data/processed/screenshots/screen_028.png,Remote job offer: earn a high weekly income after a refundable setup fee. Please check using the official app if unsure.,https://remote-careers.example.com/apply,scam,job,chat,synthetic_pil_screenshots
+data/processed/screenshots/screen_029.png,Guaranteed investment returns are available. Transfer funds to begin now.,https://fast-invest.example.com/start,scam,investment,sms,synthetic_pil_screenshots
+data/processed/screenshots/screen_030.png,Verify your account password and one-time code to prevent suspension.,https://account-verify.example.com,scam,account-verification,email,synthetic_pil_screenshots
+data/processed/screenshots/screen_031.png,I am from support. Move your savings to this protected wallet immediately. Review the details before taking action.,https://support-check.example.com,scam,impersonation,chat,synthetic_pil_screenshots
+data/processed/screenshots/screen_032.png,Unusual activity was detected. Sign in through this link to review it.,https://review-security.example.com,scam,phishing,sms,synthetic_pil_screenshots
+data/processed/screenshots/screen_033.png,Your library book is due next week. Renew it from the library website.,,legit,legitimate,email,synthetic_pil_screenshots
+data/processed/screenshots/screen_034.png,The team lunch is at noon. Please reply with your meal preference. Please check using the official app if unsure.,,legit,legitimate,chat,synthetic_pil_screenshots
+data/processed/screenshots/screen_035.png,Your parcel has been delivered to the front desk. No action is needed.,,legit,legitimate,sms,synthetic_pil_screenshots
+data/processed/screenshots/screen_036.png,Your monthly statement is ready in the bank app you already use.,,legit,legitimate,email,synthetic_pil_screenshots
+data/processed/screenshots/screen_037.png,The community garden will be closed on Saturday for routine maintenance. Please check using the official app if unsure.,,legit,legitimate,chat,synthetic_pil_screenshots
+data/processed/screenshots/screen_038.png,Your appointment is confirmed for Tuesday. Call the published office number if needed.,,legit,legitimate,sms,synthetic_pil_screenshots
+data/processed/screenshots/screen_039.png,Thanks for attending the workshop. The notes are in the shared folder.,,legit,legitimate,email,synthetic_pil_screenshots
+data/processed/screenshots/screen_040.png,Your order is ready for collection. Check the retailer app for store hours. You can ignore this if it does not apply.,,legit,legitimate,chat,synthetic_pil_screenshots
+data/processed/screenshots/screen_041.png,Your parcel is waiting. Pay a small customs fee to reschedule delivery.,https://parcel-update.example.com/fee,scam,delivery,sms,synthetic_pil_screenshots
+data/processed/screenshots/screen_042.png,Your bank account will be locked today. Confirm your details to keep access.,https://secure-bank-check.example.com/login,scam,financial/banking,email,synthetic_pil_screenshots
+data/processed/screenshots/screen_043.png,You won a prize draw. Pay a processing charge to claim your reward. You can ignore this if it does not apply.,https://claim-reward.example.com,scam,prize/lottery,chat,synthetic_pil_screenshots
+data/processed/screenshots/screen_044.png,Remote job offer: earn a high weekly income after a refundable setup fee.,https://remote-careers.example.com/apply,scam,job,sms,synthetic_pil_screenshots
+data/processed/screenshots/screen_045.png,Guaranteed investment returns are available. Transfer funds to begin now.,https://fast-invest.example.com/start,scam,investment,email,synthetic_pil_screenshots
+data/processed/screenshots/screen_046.png,Verify your account password and one-time code to prevent suspension. You can ignore this if it does not apply.,https://account-verify.example.com,scam,account-verification,chat,synthetic_pil_screenshots
+data/processed/screenshots/screen_047.png,I am from support. Move your savings to this protected wallet immediately.,https://support-check.example.com,scam,impersonation,sms,synthetic_pil_screenshots
+data/processed/screenshots/screen_048.png,Unusual activity was detected. Sign in through this link to review it.,https://review-security.example.com,scam,phishing,email,synthetic_pil_screenshots

@@ -1,0 +1,5 @@
+# System Usability Scale questionnaire template
+
+After using the system, rate each statement from 1 (strongly disagree) to 5 (strongly agree). Leave unanswered rather than guessing. Q1: I would like to use this system frequently. Q2: I found the system unnecessarily complex. Q3: I thought the system was easy to use. Q4: I think I would need technical support to use this system. Q5: I found the functions were well integrated. Q6: I thought there was too much inconsistency. Q7: I imagine most people would learn this system quickly. Q8: I found the system cumbersome to use. Q9: I felt confident using the system. Q10: I needed to learn a lot before I could get going.
+
+Record anonymous respondent identifiers and Q1–Q10 values in `docs/sus_responses_template.csv`. Score only collected, consented responses with `python scripts/score_sus.py path/to/responses.csv`. Each complete row is scored as `2.5 * (sum(odd response - 1) + sum(5 - even response))`. Do not include names or other personal information.

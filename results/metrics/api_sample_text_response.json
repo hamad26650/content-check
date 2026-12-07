@@ -1,0 +1,355 @@
+{
+  "analysis": {
+    "text": {
+      "scam_probability": 0.9915966386554622,
+      "label": "scam",
+      "category": "other",
+      "category_probs": {
+        "account-verification": 0.1802228699323121,
+        "delivery": 0.02598996483618142,
+        "financial/banking": 0.08843357344144057,
+        "impersonation": 0.02863851005117188,
+        "investment": 0.013678976000514273,
+        "job": 0.012275580996151069,
+        "other": 0.5192711078702633,
+        "phishing": 0.10243158148669809,
+        "prize/lottery": 0.029057835385267447
+      },
+      "confidence_level": "High",
+      "highlights": [
+        {
+          "type": "model_attribution",
+          "start": 0,
+          "end": 4,
+          "span": "Your",
+          "weight": 0.15284411090307157,
+          "reason": "This text feature raises the model's scam estimate."
+        },
+        {
+          "type": "model_attribution",
+          "start": 0,
+          "end": 4,
+          "span": "Your",
+          "weight": 0.06955278894136571,
+          "reason": "This text feature raises the model's scam estimate."
+        },
+        {
+          "type": "model_attribution",
+          "start": 5,
+          "end": 12,
+          "span": "account",
+          "weight": 0.09169308809059995,
+          "reason": "This text feature raises the model's scam estimate."
+        },
+        {
+          "type": "threat_or_suspension",
+          "start": 5,
+          "end": 30,
+          "span": "account will be suspended",
+          "reason": "Threatens account access or other consequences."
+        },
+        {
+          "type": "model_attribution",
+          "start": 13,
+          "end": 17,
+          "span": "will",
+          "weight": -0.0544267464622107,
+          "reason": "This text feature lowers the model's scam estimate."
+        },
+        {
+          "type": "model_attribution",
+          "start": 18,
+          "end": 20,
+          "span": "be",
+          "weight": 0.06767908099370325,
+          "reason": "This text feature raises the model's scam estimate."
+        },
+        {
+          "type": "model_attribution",
+          "start": 21,
+          "end": 30,
+          "span": "suspended",
+          "weight": 0.0174799281066025,
+          "reason": "This text feature raises the model's scam estimate."
+        },
+        {
+          "type": "model_attribution",
+          "start": 32,
+          "end": 36,
+          "span": "Send",
+          "weight": -0.054016133807067594,
+          "reason": "This text feature lowers the model's scam estimate."
+        },
+        {
+          "type": "money_request",
+          "start": 32,
+          "end": 48,
+          "span": "Send your OTP to",
+          "reason": "Mentions sending money, a payment, or a cash-like instrument."
+        },
+        {
+          "type": "model_attribution",
+          "start": 42,
+          "end": 45,
+          "span": "OTP",
+          "weight": 0.054928907903289324,
+          "reason": "This text feature raises the model's scam estimate."
+        },
+        {
+          "type": "credential_request",
+          "start": 42,
+          "end": 45,
+          "span": "OTP",
+          "reason": "Requests or mentions a password, OTP, PIN, or security code."
+        },
+        {
+          "type": "model_attribution",
+          "start": 46,
+          "end": 48,
+          "span": "to",
+          "weight": -0.06207334240886473,
+          "reason": "This text feature lowers the model's scam estimate."
+        },
+        {
+          "type": "model_attribution",
+          "start": 49,
+          "end": 55,
+          "span": "verify",
+          "weight": 0.039049481315422484,
+          "reason": "This text feature raises the model's scam estimate."
+        }
+      ],
+      "signals": [
+        {
+          "type": "threat_or_suspension",
+          "start": 5,
+          "end": 30,
+          "span": "account will be suspended",
+          "reason": "Threatens account access or other consequences."
+        },
+        {
+          "type": "money_request",
+          "start": 32,
+          "end": 48,
+          "span": "Send your OTP to",
+          "reason": "Mentions sending money, a payment, or a cash-like instrument."
+        },
+        {
+          "type": "credential_request",
+          "start": 42,
+          "end": 45,
+          "span": "OTP",
+          "reason": "Requests or mentions a password, OTP, PIN, or security code."
+        }
+      ],
+      "recommendation_hints": [
+        "Do not share passwords, PINs, or one-time codes in response to this message.",
+        "Verify the sender through an official website or phone number you find independently.",
+        "Do not send money or gift cards until the request is verified through a trusted channel."
+      ],
+      "latency_ms": 12.365099995804485,
+      "model": "Linear SVM C=0.5"
+    }
+  },
+  "risk_assessment": {
+    "overall_score": 99.71,
+    "weighted_average_score": 99.16,
+    "fusion_method": "maximum",
+    "level": "Very High",
+    "wording": "The available checks show characteristics associated with digital-content risk; this is a probabilistic assessment.",
+    "contributing_factors": [
+      {
+        "module": "scam",
+        "probability": 0.9915966386554622,
+        "weight": 1.0,
+        "weighted_points": 99.15966386554622
+      }
+    ],
+    "modules": {
+      "scam": {
+        "available": true,
+        "probability": 0.9915966386554622,
+        "weight": 1.0,
+        "assessment": {
+          "scam_probability": 0.9915966386554622,
+          "label": "scam",
+          "category": "other",
+          "category_probs": {
+            "account-verification": 0.1802228699323121,
+            "delivery": 0.02598996483618142,
+            "financial/banking": 0.08843357344144057,
+            "impersonation": 0.02863851005117188,
+            "investment": 0.013678976000514273,
+            "job": 0.012275580996151069,
+            "other": 0.5192711078702633,
+            "phishing": 0.10243158148669809,
+            "prize/lottery": 0.029057835385267447
+          },
+          "confidence_level": "High",
+          "highlights": [
+            {
+              "type": "model_attribution",
+              "start": 0,
+              "end": 4,
+              "span": "Your",
+              "weight": 0.15284411090307157,
+              "reason": "This text feature raises the model's scam estimate."
+            },
+            {
+              "type": "model_attribution",
+              "start": 0,
+              "end": 4,
+              "span": "Your",
+              "weight": 0.06955278894136571,
+              "reason": "This text feature raises the model's scam estimate."
+            },
+            {
+              "type": "model_attribution",
+              "start": 5,
+              "end": 12,
+              "span": "account",
+              "weight": 0.09169308809059995,
+              "reason": "This text feature raises the model's scam estimate."
+            },
+            {
+              "type": "threat_or_suspension",
+              "start": 5,
+              "end": 30,
+              "span": "account will be suspended",
+              "reason": "Threatens account access or other consequences."
+            },
+            {
+              "type": "model_attribution",
+              "start": 13,
+              "end": 17,
+              "span": "will",
+              "weight": -0.0544267464622107,
+              "reason": "This text feature lowers the model's scam estimate."
+            },
+            {
+              "type": "model_attribution",
+              "start": 18,
+              "end": 20,
+              "span": "be",
+              "weight": 0.06767908099370325,
+              "reason": "This text feature raises the model's scam estimate."
+            },
+            {
+              "type": "model_attribution",
+              "start": 21,
+              "end": 30,
+              "span": "suspended",
+              "weight": 0.0174799281066025,
+              "reason": "This text feature raises the model's scam estimate."
+            },
+            {
+              "type": "model_attribution",
+              "start": 32,
+              "end": 36,
+              "span": "Send",
+              "weight": -0.054016133807067594,
+              "reason": "This text feature lowers the model's scam estimate."
+            },
+            {
+              "type": "money_request",
+              "start": 32,
+              "end": 48,
+              "span": "Send your OTP to",
+              "reason": "Mentions sending money, a payment, or a cash-like instrument."
+            },
+            {
+              "type": "model_attribution",
+              "start": 42,
+              "end": 45,
+              "span": "OTP",
+              "weight": 0.054928907903289324,
+              "reason": "This text feature raises the model's scam estimate."
+            },
+            {
+              "type": "credential_request",
+              "start": 42,
+              "end": 45,
+              "span": "OTP",
+              "reason": "Requests or mentions a password, OTP, PIN, or security code."
+            },
+            {
+              "type": "model_attribution",
+              "start": 46,
+              "end": 48,
+              "span": "to",
+              "weight": -0.06207334240886473,
+              "reason": "This text feature lowers the model's scam estimate."
+            },
+            {
+              "type": "model_attribution",
+              "start": 49,
+              "end": 55,
+              "span": "verify",
+              "weight": 0.039049481315422484,
+              "reason": "This text feature raises the model's scam estimate."
+            }
+          ],
+          "signals": [
+            {
+              "type": "threat_or_suspension",
+              "start": 5,
+              "end": 30,
+              "span": "account will be suspended",
+              "reason": "Threatens account access or other consequences."
+            },
+            {
+              "type": "money_request",
+              "start": 32,
+              "end": 48,
+              "span": "Send your OTP to",
+              "reason": "Mentions sending money, a payment, or a cash-like instrument."
+            },
+            {
+              "type": "credential_request",
+              "start": 42,
+              "end": 45,
+              "span": "OTP",
+              "reason": "Requests or mentions a password, OTP, PIN, or security code."
+            }
+          ],
+          "recommendation_hints": [
+            "Do not share passwords, PINs, or one-time codes in response to this message.",
+            "Verify the sender through an official website or phone number you find independently.",
+            "Do not send money or gift cards until the request is verified through a trusted channel."
+          ],
+          "latency_ms": 12.365099995804485,
+          "model": "Linear SVM C=0.5"
+        }
+      },
+      "url": {
+        "available": false,
+        "probability": null,
+        "weight": null,
+        "assessment": null
+      },
+      "ai_image": {
+        "available": false,
+        "probability": null,
+        "weight": null,
+        "assessment": null
+      },
+      "manipulation": {
+        "available": false,
+        "probability": null,
+        "weight": null,
+        "assessment": null
+      }
+    },
+    "uncertainty_notes": [
+      "A credential or one-time-code request raises the combined-risk floor.",
+      "AI-image probability was not assessed for this input.",
+      "Image-manipulation indicators were not assessed for this input.",
+      "The combined score is a heuristic fusion and has not been separately calibrated.",
+      "URL risk was not assessed for this input."
+    ],
+    "recommendations": [
+      "Do not share an OTP, password, or PIN in response to this content.",
+      "Verify the sender through an official channel you locate independently."
+    ]
+  }
+}

@@ -1,0 +1,10 @@
+# Normalized for module contribution attribution; the measured fusion experiment selected maximum.
+weights:
+  scam: 0.40
+  url: 0.30
+  ai_image: 0.20
+  manipulation: 0.10
+fusion_method: maximum
+strong_url_threshold: 0.85
+credential_floor: 65
+strong_url_floor: 75

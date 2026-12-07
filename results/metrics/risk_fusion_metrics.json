@@ -1,0 +1,54 @@
+{
+  "selected_by": "macro-F1, then PR-AUC, then lower Brier score",
+  "selected_fusion": "maximum",
+  "scenario_count": 24,
+  "risk_positive_count": 20,
+  "risk_negative_count": 4,
+  "seed": 41,
+  "synthetic_scenario_experiment": true,
+  "note": "Constructed combinations of measured local model outputs and source labels; small exploratory set, not an independent production validation sample.",
+  "comparison": [
+    {
+      "fusion": "weighted_average",
+      "accuracy": 0.4583333333333333,
+      "precision": 0.8888888888888888,
+      "recall": 0.4,
+      "macro_f1": 0.4337568058076225,
+      "roc_auc": 0.7999999999999999,
+      "pr_auc": 0.9509661917459905,
+      "brier": 0.2795903881674422,
+      "false_positives": 1,
+      "false_negatives": 12,
+      "threshold": 0.5,
+      "support": 24
+    },
+    {
+      "fusion": "noisy_or",
+      "accuracy": 0.7916666666666666,
+      "precision": 0.9411764705882353,
+      "recall": 0.8,
+      "macro_f1": 0.7051597051597052,
+      "roc_auc": 0.8624999999999999,
+      "pr_auc": 0.9707863715661703,
+      "brier": 0.15240045453001091,
+      "false_positives": 1,
+      "false_negatives": 4,
+      "threshold": 0.5,
+      "support": 24
+    },
+    {
+      "fusion": "maximum",
+      "accuracy": 0.875,
+      "precision": 0.9473684210526315,
+      "recall": 0.9,
+      "macro_f1": 0.7948717948717949,
+      "roc_auc": 0.8749999999999999,
+      "pr_auc": 0.9710244668042656,
+      "brier": 0.10423475949109562,
+      "false_positives": 1,
+      "false_negatives": 2,
+      "threshold": 0.5,
+      "support": 24
+    }
+  ]
+}

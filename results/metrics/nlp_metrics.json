@@ -1,0 +1,1239 @@
+{
+  "date": "2026-10-09",
+  "seed": 41,
+  "data": {
+    "rows": 21656,
+    "train_rows": 14075,
+    "validation_rows": 3249,
+    "test_rows": 4332,
+    "train_label_counts": {
+      "legit": 9875,
+      "scam": 4200
+    },
+    "validation_label_counts": {
+      "legit": 2280,
+      "scam": 969
+    },
+    "test_label_counts": {
+      "legit": 3039,
+      "scam": 1293
+    },
+    "text_max_chars": 4000
+  },
+  "search": [
+    {
+      "model": "Logistic Regression",
+      "configuration": "C=0.5",
+      "validation_metrics": {
+        "accuracy": 0.9716835949522931,
+        "precision_macro": 0.9661764705882353,
+        "recall_macro": 0.9661764705882353,
+        "f1_macro": 0.9661764705882353,
+        "roc_auc": 0.9945761591802003,
+        "pr_auc": 0.9860486348470973,
+        "per_class": {
+          "legit": {
+            "precision": 0.9798245614035088,
+            "recall": 0.9798245614035088,
+            "f1-score": 0.9798245614035088,
+            "support": 2280.0
+          },
+          "scam": {
+            "precision": 0.9525283797729618,
+            "recall": 0.9525283797729618,
+            "f1-score": 0.9525283797729618,
+            "support": 969.0
+          }
+        },
+        "confusion_matrix": [
+          [
+            2234,
+            46
+          ],
+          [
+            46,
+            923
+          ]
+        ],
+        "false_positive_count": 46,
+        "false_negative_count": 46,
+        "threshold": 0.5
+      },
+      "fit_seconds": 4.329421500002354,
+      "note": ""
+    },
+    {
+      "model": "Logistic Regression",
+      "configuration": "C=1.0",
+      "validation_metrics": {
+        "accuracy": 0.9766081871345029,
+        "precision_macro": 0.9717964517992819,
+        "recall_macro": 0.9723555211558308,
+        "f1_macro": 0.9720753812261663,
+        "roc_auc": 0.9954524469067405,
+        "pr_auc": 0.9884747711003441,
+        "per_class": {
+          "legit": {
+            "precision": 0.9837576821773486,
+            "recall": 0.9828947368421053,
+            "f1-score": 0.9833260201842914,
+            "support": 2280.0
+          },
+          "scam": {
+            "precision": 0.9598352214212152,
+            "recall": 0.9618163054695562,
+            "f1-score": 0.9608247422680413,
+            "support": 969.0
+          }
+        },
+        "confusion_matrix": [
+          [
+            2241,
+            39
+          ],
+          [
+            37,
+            932
+          ]
+        ],
+        "false_positive_count": 39,
+        "false_negative_count": 37,
+        "threshold": 0.5
+      },
+      "fit_seconds": 5.144797600001766,
+      "note": ""
+    },
+    {
+      "model": "Logistic Regression",
+      "configuration": "C=2.0",
+      "validation_metrics": {
+        "accuracy": 0.9809172052939366,
+        "precision_macro": 0.9777499251381542,
+        "recall_macro": 0.9766124871001032,
+        "f1_macro": 0.9771787570002909,
+        "roc_auc": 0.9959639164991942,
+        "pr_auc": 0.989980673586914,
+        "per_class": {
+          "legit": {
+            "precision": 0.9855516637478109,
+            "recall": 0.987280701754386,
+            "f1-score": 0.9864154250657318,
+            "support": 2280.0
+          },
+          "scam": {
+            "precision": 0.9699481865284975,
+            "recall": 0.9659442724458205,
+            "f1-score": 0.96794208893485,
+            "support": 969.0
+          }
+        },
+        "confusion_matrix": [
+          [
+            2251,
+            29
+          ],
+          [
+            33,
+            936
+          ]
+        ],
+        "false_positive_count": 29,
+        "false_negative_count": 33,
+        "threshold": 0.5
+      },
+      "fit_seconds": 5.9296973000018625,
+      "note": ""
+    },
+    {
+      "model": "Linear SVM",
+      "configuration": "C=0.5",
+      "validation_metrics": {
+        "accuracy": 0.9861495844875346,
+        "precision_macro": 0.9858991267382007,
+        "recall_macro": 0.9809339525283798,
+        "f1_macro": 0.9833714665717062,
+        "roc_auc": 0.9964450600184671,
+        "pr_auc": 0.9915697800203188,
+        "per_class": {
+          "legit": {
+            "precision": 0.9865041358293426,
+            "recall": 0.993859649122807,
+            "f1-score": 0.9901682324666813,
+            "support": 2280.0
+          },
+          "scam": {
+            "precision": 0.9852941176470589,
+            "recall": 0.9680082559339526,
+            "f1-score": 0.9765747006767309,
+            "support": 969.0
+          }
+        },
+        "confusion_matrix": [
+          [
+            2266,
+            14
+          ],
+          [
+            31,
+            938
+          ]
+        ],
+        "false_positive_count": 14,
+        "false_negative_count": 31,
+        "threshold": 0.0
+      },
+      "fit_seconds": 1.881410699999833,
+      "note": ""
+    },
+    {
+      "model": "Linear SVM",
+      "configuration": "C=1.0",
+      "validation_metrics": {
+        "accuracy": 0.9861495844875346,
+        "precision_macro": 0.9858991267382007,
+        "recall_macro": 0.9809339525283798,
+        "f1_macro": 0.9833714665717062,
+        "roc_auc": 0.9964093024097912,
+        "pr_auc": 0.9918253185708165,
+        "per_class": {
+          "legit": {
+            "precision": 0.9865041358293426,
+            "recall": 0.993859649122807,
+            "f1-score": 0.9901682324666813,
+            "support": 2280.0
+          },
+          "scam": {
+            "precision": 0.9852941176470589,
+            "recall": 0.9680082559339526,
+            "f1-score": 0.9765747006767309,
+            "support": 969.0
+          }
+        },
+        "confusion_matrix": [
+          [
+            2266,
+            14
+          ],
+          [
+            31,
+            938
+          ]
+        ],
+        "false_positive_count": 14,
+        "false_negative_count": 31,
+        "threshold": 0.0
+      },
+      "fit_seconds": 2.293708699999115,
+      "note": ""
+    },
+    {
+      "model": "Linear SVM",
+      "configuration": "C=2.0",
+      "validation_metrics": {
+        "accuracy": 0.9846106494305941,
+        "precision_macro": 0.98478894896041,
+        "recall_macro": 0.9783539731682147,
+        "f1_macro": 0.9814958506053915,
+        "roc_auc": 0.9963477450075136,
+        "pr_auc": 0.9919361427938337,
+        "per_class": {
+          "legit": {
+            "precision": 0.9843614248479583,
+            "recall": 0.993859649122807,
+            "f1-score": 0.9890877346137058,
+            "support": 2280.0
+          },
+          "scam": {
+            "precision": 0.9852164730728616,
+            "recall": 0.9628482972136223,
+            "f1-score": 0.9739039665970772,
+            "support": 969.0
+          }
+        },
+        "confusion_matrix": [
+          [
+            2266,
+            14
+          ],
+          [
+            36,
+            933
+          ]
+        ],
+        "false_positive_count": 14,
+        "false_negative_count": 36,
+        "threshold": 0.0
+      },
+      "fit_seconds": 2.862290100001701,
+      "note": ""
+    },
+    {
+      "model": "Random Forest",
+      "configuration": "trees=160 depth=28 6k train cap",
+      "validation_metrics": {
+        "accuracy": 0.9498307171437366,
+        "precision_macro": 0.9380252100840336,
+        "recall_macro": 0.9428921568627451,
+        "f1_macro": 0.9404070357882763,
+        "roc_auc": 0.9833921749678634,
+        "pr_auc": 0.9709072452904146,
+        "per_class": {
+          "legit": {
+            "precision": 0.9681556833259619,
+            "recall": 0.9600877192982457,
+            "f1-score": 0.9641048227262717,
+            "support": 2280.0
+          },
+          "scam": {
+            "precision": 0.9078947368421053,
+            "recall": 0.9256965944272446,
+            "f1-score": 0.916709248850281,
+            "support": 969.0
+          }
+        },
+        "confusion_matrix": [
+          [
+            2189,
+            91
+          ],
+          [
+            72,
+            897
+          ]
+        ],
+        "false_positive_count": 91,
+        "false_negative_count": 72,
+        "threshold": 0.5
+      },
+      "fit_seconds": 7.7623908999994455,
+      "note": "Stratified 6,000-row RF fit cap for CPU/memory."
+    }
+  ],
+  "comparison_test_metrics": [
+    {
+      "model": "Logistic Regression C=0.5",
+      "accuracy": 0.9801477377654663,
+      "precision_macro": 0.9755034512700049,
+      "recall_macro": 0.9771859866591236,
+      "f1_macro": 0.9763392647333411,
+      "roc_auc": 0.9964618250956183,
+      "pr_auc": 0.9899839487326061
+    },
+    {
+      "model": "Logistic Regression C=1.0",
+      "accuracy": 0.9822253000923361,
+      "precision_macro": 0.9790842927694448,
+      "recall_macro": 0.9784445671086395,
+      "f1_macro": 0.978763655421458,
+      "roc_auc": 0.997203918026725,
+      "pr_auc": 0.9922269382843273
+    },
+    {
+      "model": "Logistic Regression C=2.0",
+      "accuracy": 0.9838411819021238,
+      "precision_macro": 0.9815380057439926,
+      "recall_macro": 0.9798184315423089,
+      "f1_macro": 0.9806726804603374,
+      "roc_auc": 0.9977220597303373,
+      "pr_auc": 0.9938328639270461
+    },
+    {
+      "model": "Linear SVM C=0.5",
+      "accuracy": 0.9866112650046168,
+      "precision_macro": 0.9859416190421213,
+      "recall_macro": 0.9820149350019736,
+      "f1_macro": 0.9839499472612653,
+      "roc_auc": 0.9984471018293506,
+      "pr_auc": 0.9959223859300483
+    },
+    {
+      "model": "Linear SVM C=1.0",
+      "accuracy": 0.9863804247460757,
+      "precision_macro": 0.9862184152193255,
+      "recall_macro": 0.9811838978049472,
+      "f1_macro": 0.9836547778157294,
+      "roc_auc": 0.9985417721209734,
+      "pr_auc": 0.9963143540614148
+    },
+    {
+      "model": "Linear SVM C=2.0",
+      "accuracy": 0.9859187442289935,
+      "precision_macro": 0.9858852369225194,
+      "recall_macro": 0.9804105025999974,
+      "f1_macro": 0.9830930474210678,
+      "roc_auc": 0.9985771462353162,
+      "pr_auc": 0.9964977505134409
+    },
+    {
+      "model": "Random Forest trees=160 depth=28 6k train cap",
+      "accuracy": 0.9621421975992613,
+      "precision_macro": 0.9520444748417215,
+      "recall_macro": 0.9583542333271493,
+      "f1_macro": 0.9551156943696494,
+      "roc_auc": 0.989171067435532,
+      "pr_auc": 0.9807671397313344
+    },
+    {
+      "model": "DistilBERT two-head fine-tune",
+      "accuracy": 0.9395198522622346,
+      "precision_macro": 0.9407005255936229,
+      "recall_macro": 0.9133484347717873,
+      "f1_macro": 0.9255594336613049,
+      "roc_auc": 0.979747683313623,
+      "pr_auc": 0.9627877108439958
+    },
+    {
+      "model": "Linear SVM C=0.5 isotonic-calibrated",
+      "accuracy": 0.9854570637119113,
+      "precision_macro": 0.9821237581675779,
+      "recall_macro": 0.9831918241514603,
+      "f1_macro": 0.9826556390367727,
+      "roc_auc": 0.998469878687147,
+      "pr_auc": 0.9950941142559186
+    }
+  ],
+  "selected_model": {
+    "name": "Linear SVM C=0.5",
+    "threshold": 0.5,
+    "calibrated_metrics": {
+      "accuracy": 0.9854570637119113,
+      "precision_macro": 0.9821237581675779,
+      "recall_macro": 0.9831918241514603,
+      "f1_macro": 0.9826556390367727,
+      "roc_auc": 0.998469878687147,
+      "pr_auc": 0.9950941142559186,
+      "per_class": {
+        "legit": {
+          "precision": 0.9904416611733685,
+          "recall": 0.9888121092464627,
+          "f1-score": 0.9896262143915693,
+          "support": 3039.0
+        },
+        "scam": {
+          "precision": 0.9738058551617874,
+          "recall": 0.9775715390564579,
+          "f1-score": 0.975685063681976,
+          "support": 1293.0
+        }
+      },
+      "confusion_matrix": [
+        [
+          3005,
+          34
+        ],
+        [
+          29,
+          1264
+        ]
+      ],
+      "false_positive_count": 34,
+      "false_negative_count": 29,
+      "threshold": 0.5,
+      "brier_score": 0.011301918080475199,
+      "uncalibrated_brier_score": 0.0689412007553921,
+      "selected_model": "Linear SVM C=0.5",
+      "calibration": "Isotonic regression fitted on validation split"
+    },
+    "calibration": {
+      "brier_score": 0.011301918080475199,
+      "uncalibrated_brier_score": 0.0689412007553921,
+      "reliability_bins": [
+        {
+          "mean_predicted": 0.006252599119306946,
+          "observed_rate": 0.004699563611950319
+        },
+        {
+          "mean_predicted": 0.13991304347826086,
+          "observed_rate": 0.24
+        },
+        {
+          "mean_predicted": 0.3333333333333333,
+          "observed_rate": 0.6
+        },
+        {
+          "mean_predicted": 0.5552884615384616,
+          "observed_rate": 0.4230769230769231
+        },
+        {
+          "mean_predicted": 0.795285498486711,
+          "observed_rate": 1.0
+        },
+        {
+          "mean_predicted": 0.8711596170810855,
+          "observed_rate": 0.8461538461538461
+        },
+        {
+          "mean_predicted": 0.9889424318380007,
+          "observed_rate": 0.9864864864864865
+        }
+      ]
+    }
+  },
+  "transformer": {
+    "name": "DistilBERT two-head fine-tune",
+    "binary_metrics": {
+      "accuracy": 0.9395198522622346,
+      "precision_macro": 0.9407005255936229,
+      "recall_macro": 0.9133484347717873,
+      "f1_macro": 0.9255594336613049,
+      "roc_auc": 0.979747683313623,
+      "pr_auc": 0.9627877108439958,
+      "per_class": {
+        "legit": {
+          "precision": 0.9381508362259388,
+          "recall": 0.9782823297137216,
+          "f1-score": 0.9577963917525774,
+          "support": 3039.0
+        },
+        "scam": {
+          "precision": 0.943250214961307,
+          "recall": 0.848414539829853,
+          "f1-score": 0.8933224755700325,
+          "support": 1293.0
+        }
+      },
+      "confusion_matrix": [
+        [
+          2973,
+          66
+        ],
+        [
+          196,
+          1097
+        ]
+      ],
+      "false_positive_count": 66,
+      "false_negative_count": 196,
+      "threshold": 0.5,
+      "brier_score": 0.04664954845406481,
+      "calibration": "Raw softmax; uncalibrated DistilBERT is comparison-only"
+    },
+    "category_metrics": {
+      "accuracy": 0.48491879350348027,
+      "precision_macro": 0.31374756192735753,
+      "recall_macro": 0.2561009468463165,
+      "f1_macro": 0.2407088748056906,
+      "roc_auc_macro_ovr": 0.65122194709252,
+      "pr_auc_macro": 0.2667914034893182,
+      "labels": [
+        "account-verification",
+        "delivery",
+        "financial/banking",
+        "impersonation",
+        "investment",
+        "job",
+        "other",
+        "phishing",
+        "prize/lottery"
+      ],
+      "confusion_matrix": [
+        [
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          2,
+          0,
+          0
+        ],
+        [
+          0,
+          9,
+          0,
+          0,
+          0,
+          0,
+          27,
+          16,
+          0
+        ],
+        [
+          0,
+          9,
+          71,
+          0,
+          11,
+          0,
+          35,
+          59,
+          1
+        ],
+        [
+          0,
+          0,
+          3,
+          0,
+          2,
+          0,
+          9,
+          9,
+          0
+        ],
+        [
+          0,
+          1,
+          7,
+          0,
+          23,
+          0,
+          14,
+          8,
+          0
+        ],
+        [
+          0,
+          5,
+          5,
+          0,
+          1,
+          0,
+          7,
+          3,
+          0
+        ],
+        [
+          0,
+          34,
+          40,
+          0,
+          3,
+          0,
+          462,
+          231,
+          1
+        ],
+        [
+          0,
+          3,
+          7,
+          0,
+          0,
+          0,
+          23,
+          48,
+          2
+        ],
+        [
+          0,
+          3,
+          4,
+          0,
+          3,
+          0,
+          48,
+          29,
+          14
+        ]
+      ],
+      "per_class": {
+        "account-verification": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1-score": 0.0,
+          "support": 3.0,
+          "roc_auc": 0.1904392764857881,
+          "pr_auc": 0.0018269509539697232
+        },
+        "delivery": {
+          "precision": 0.140625,
+          "recall": 0.17307692307692307,
+          "f1-score": 0.15517241379310345,
+          "support": 52.0,
+          "roc_auc": 0.7666119134692866,
+          "pr_auc": 0.2150945569208454
+        },
+        "financial/banking": {
+          "precision": 0.5144927536231884,
+          "recall": 0.3817204301075269,
+          "f1-score": 0.4382716049382716,
+          "support": 186.0,
+          "roc_auc": 0.7557867334945751,
+          "pr_auc": 0.4581616475286523
+        },
+        "impersonation": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1-score": 0.0,
+          "support": 23.0,
+          "roc_auc": 0.5512495720643615,
+          "pr_auc": 0.034457609476100534
+        },
+        "investment": {
+          "precision": 0.5348837209302325,
+          "recall": 0.4339622641509434,
+          "f1-score": 0.4791666666666667,
+          "support": 53.0,
+          "roc_auc": 0.8469872185027388,
+          "pr_auc": 0.4376858055814946
+        },
+        "job": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1-score": 0.0,
+          "support": 21.0,
+          "roc_auc": 0.7170934411500449,
+          "pr_auc": 0.04121729488488671
+        },
+        "other": {
+          "precision": 0.7368421052631579,
+          "recall": 0.5992217898832685,
+          "f1-score": 0.6609442060085837,
+          "support": 771.0,
+          "roc_auc": 0.7200977980529839,
+          "pr_auc": 0.7795205949911147
+        },
+        "phishing": {
+          "precision": 0.11910669975186104,
+          "recall": 0.5783132530120482,
+          "f1-score": 0.19753086419753085,
+          "support": 83.0,
+          "roc_auc": 0.6808125062232402,
+          "pr_auc": 0.13921084787691965
+        },
+        "prize/lottery": {
+          "precision": 0.7777777777777778,
+          "recall": 0.13861386138613863,
+          "f1-score": 0.23529411764705882,
+          "support": 101.0,
+          "roc_auc": 0.6319190643896604,
+          "pr_auc": 0.2939473231898798
+        }
+      },
+      "test_scam_rows": 1293
+    },
+    "device": "cpu",
+    "epochs_run": 2,
+    "artifact": "ml\\nlp\\artifacts\\distilbert_two_head"
+  },
+  "category_head": {
+    "accuracy": 0.8298530549110595,
+    "precision_macro": 0.7123455182076686,
+    "recall_macro": 0.5846426059849649,
+    "f1_macro": 0.6320060597224418,
+    "roc_auc_macro_ovr": 0.9499421581118579,
+    "pr_auc_macro": 0.6790716555959553,
+    "per_class": {
+      "account-verification": {
+        "precision": 0.3333333333333333,
+        "recall": 0.3333333333333333,
+        "f1-score": 0.3333333333333333,
+        "support": 3.0,
+        "roc_auc": 0.9310077519379845,
+        "pr_auc": 0.22608322608322606
+      },
+      "delivery": {
+        "precision": 0.7941176470588235,
+        "recall": 0.5192307692307693,
+        "f1-score": 0.627906976744186,
+        "support": 52.0,
+        "roc_auc": 0.9609960949606396,
+        "pr_auc": 0.7071615452195207
+      },
+      "financial/banking": {
+        "precision": 0.8044692737430168,
+        "recall": 0.7741935483870968,
+        "f1-score": 0.7890410958904109,
+        "support": 186.0,
+        "roc_auc": 0.966926013346155,
+        "pr_auc": 0.8871561162246142
+      },
+      "impersonation": {
+        "precision": 0.5,
+        "recall": 0.34782608695652173,
+        "f1-score": 0.41025641025641024,
+        "support": 23.0,
+        "roc_auc": 0.8990414241698048,
+        "pr_auc": 0.31023406042156565
+      },
+      "investment": {
+        "precision": 0.8297872340425532,
+        "recall": 0.7358490566037735,
+        "f1-score": 0.78,
+        "support": 53.0,
+        "roc_auc": 0.9795343883140596,
+        "pr_auc": 0.8623572170893012
+      },
+      "job": {
+        "precision": 0.8,
+        "recall": 0.38095238095238093,
+        "f1-score": 0.5161290322580645,
+        "support": 21.0,
+        "roc_auc": 0.9768643306379156,
+        "pr_auc": 0.6649792904262706
+      },
+      "other": {
+        "precision": 0.8598130841121495,
+        "recall": 0.9546044098573282,
+        "f1-score": 0.9047326367547633,
+        "support": 771.0,
+        "roc_auc": 0.9332558104864558,
+        "pr_auc": 0.9471710491397707
+      },
+      "phishing": {
+        "precision": 0.7283950617283951,
+        "recall": 0.7108433734939759,
+        "f1-score": 0.7195121951219512,
+        "support": 83.0,
+        "roc_auc": 0.9632281190879219,
+        "pr_auc": 0.7834367050999469
+      },
+      "prize/lottery": {
+        "precision": 0.7611940298507462,
+        "recall": 0.504950495049505,
+        "f1-score": 0.6071428571428571,
+        "support": 101.0,
+        "roc_auc": 0.9386254900657852,
+        "pr_auc": 0.7230656906593808
+      }
+    },
+    "labels": [
+      "account-verification",
+      "delivery",
+      "financial/banking",
+      "impersonation",
+      "investment",
+      "job",
+      "other",
+      "phishing",
+      "prize/lottery"
+    ],
+    "confusion_matrix": [
+      [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2,
+        0,
+        0
+      ],
+      [
+        0,
+        27,
+        2,
+        0,
+        0,
+        0,
+        18,
+        4,
+        1
+      ],
+      [
+        0,
+        2,
+        144,
+        1,
+        4,
+        0,
+        21,
+        5,
+        9
+      ],
+      [
+        0,
+        0,
+        2,
+        8,
+        1,
+        0,
+        12,
+        0,
+        0
+      ],
+      [
+        0,
+        2,
+        6,
+        0,
+        39,
+        1,
+        4,
+        1,
+        0
+      ],
+      [
+        0,
+        0,
+        3,
+        0,
+        0,
+        8,
+        6,
+        4,
+        0
+      ],
+      [
+        0,
+        3,
+        16,
+        4,
+        1,
+        1,
+        736,
+        4,
+        6
+      ],
+      [
+        1,
+        0,
+        4,
+        1,
+        0,
+        0,
+        18,
+        59,
+        0
+      ],
+      [
+        1,
+        0,
+        2,
+        2,
+        2,
+        0,
+        39,
+        4,
+        51
+      ]
+    ],
+    "test_scam_rows": 1293
+  },
+  "explainability": {
+    "method": "LIME (800 local perturbations)",
+    "top_tokens": [
+      {
+        "token": "your",
+        "weight": 0.002953282602134561
+      },
+      {
+        "token": "remove",
+        "weight": 0.002945484573266475
+      },
+      {
+        "token": "cards",
+        "weight": 0.0023547562496652567
+      },
+      {
+        "token": "free",
+        "weight": 0.002274337886646119
+      },
+      {
+        "token": "reply",
+        "weight": 0.0020688212287677367
+      },
+      {
+        "token": "computron",
+        "weight": -0.001940476943721061
+      },
+      {
+        "token": "click",
+        "weight": 0.0018046074103842788
+      },
+      {
+        "token": "link",
+        "weight": 0.0017631768076925517
+      },
+      {
+        "token": "mobile",
+        "weight": 0.0014150230216179985
+      },
+      {
+        "token": "reader",
+        "weight": -0.0013694270208356584
+      },
+      {
+        "token": "our",
+        "weight": 0.0013429554653653145
+      },
+      {
+        "token": "you",
+        "weight": 0.0012925299398017565
+      },
+      {
+        "token": "into",
+        "weight": -0.0012835276359822068
+      },
+      {
+        "token": "o",
+        "weight": 0.001205050819816335
+      },
+      {
+        "token": "the",
+        "weight": -0.0011902297868876062
+      },
+      {
+        "token": "to",
+        "weight": -0.0011798402184688035
+      },
+      {
+        "token": "unsubscription",
+        "weight": 0.0011276718135634868
+      },
+      {
+        "token": "hours",
+        "weight": 0.001109951418962339
+      },
+      {
+        "token": "sent",
+        "weight": -0.0010896237739669704
+      },
+      {
+        "token": "48",
+        "weight": 0.0009757230974080116
+      },
+      {
+        "token": "error",
+        "weight": 0.0009129071406508955
+      },
+      {
+        "token": "cisco",
+        "weight": -0.0009036380406008619
+      },
+      {
+        "token": "special",
+        "weight": 0.0008191477070429429
+      },
+      {
+        "token": "offers",
+        "weight": 0.0008129880444816324
+      },
+      {
+        "token": "on",
+        "weight": -0.0008102022640856156
+      },
+      {
+        "token": "th",
+        "weight": -0.0008098104326890268
+      },
+      {
+        "token": "usa",
+        "weight": 0.0007823765338694233
+      },
+      {
+        "token": "approximate",
+        "weight": -0.0007756579391472212
+      },
+      {
+        "token": "above",
+        "weight": 0.0006956476485576175
+      },
+      {
+        "token": "us",
+        "weight": 0.0005734648931306817
+      }
+    ]
+  },
+  "error_examples": {
+    "false_positives": [
+      {
+        "text": "Your order from Flipkart has been delivered today. Track ID: FD31289045.",
+        "true_label": "legit",
+        "scam_probability": 0.5625
+      },
+      {
+        "text": "idc get over here, you are not weaseling your way out of this shit twice in a row",
+        "true_label": "legit",
+        "scam_probability": 0.5625
+      },
+      {
+        "text": "good answer \" . . . if my people , who are called by my name , will humble themselves and pray and seek my face and turn from their wicked ways , then will i hear from heaven and will forgive their sin and will heal their land . \" - 2 chronicles 7 : 14 bryant gumbel recently interviewed billy graham ' s daughter . gumb",
+        "true_label": "legit",
+        "scam_probability": 0.9206349206349206
+      },
+      {
+        "text": "K.k.how is your business now?",
+        "true_label": "legit",
+        "scam_probability": 0.9206349206349206
+      },
+      {
+        "text": "For almost a year, we've been working on a new effort that we're finally ready to show you. We're proud to introduce our new Apparel and Accessories store with over 400 major clothing brands (including Gap, Old Navy, Nordstrom, Lands' End, Target, Eddie Bauer, Foot Locker, and many more).Our goal is to provide complete",
+        "true_label": "legit",
+        "scam_probability": 0.9206349206349206
+      },
+      {
+        "text": "Bitte beachten Sie die Angebote unserer Werbepartner. Diese ermÃ¶glichen den kostenfreien Betrieb des Fax2Mail-Service. Vielen Dank. Der neue Cyberport-Katalog ist da! Â Reinschauen ist jetzt auch offline mÃ¶glich, mit dem druckfrischen Cyberport-Katalog. StÃ¶bern Sie in unserem Angebot, wann und wo Sie wollen. Entdeck",
+        "true_label": "legit",
+        "scam_probability": 0.9915254237288136
+      },
+      {
+        "text": "hunter ' s birthday party pictures if the above link doesn ' t work , try going to http : / / www . abacustech . net / pic - ram .",
+        "true_label": "legit",
+        "scam_probability": 0.5625
+      },
+      {
+        "text": "Haiyoh... Maybe your hamster was jealous of million",
+        "true_label": "legit",
+        "scam_probability": 0.5625
+      },
+      {
+        "text": "elm course offering effective negotiating - september 4 & 5 , 2001 in eb 552 cost : $ 950 . 00 effective negotiating is an intensive two - day seminar that teaches strategies , tactics , techniques , and psychological insights that provide you with the tools to make better win - win agreements . the skills learned can ",
+        "true_label": "legit",
+        "scam_probability": 0.5625
+      },
+      {
+        "text": "your amazon . com order ( # <phone> ) hello from amazon . com . we ' re writing to confirm that we have processed your refund for $ 18 . 00 for the above - referenced order . this amount should appear as a credit on your next credit card statement . for more information about this refund , please visit your account ( h",
+        "true_label": "legit",
+        "scam_probability": 0.9787234042553191
+      },
+      {
+        "text": "----------------------------------------------------------------- Back to school! Find out what's in store for September with a One Month Forecast for only $4.95! http://www.chartshop.com/scripts/runisa.dll?AO:495SHOP::DAILY -----------------------------------------------------------------Greetings --Here is your horos",
+        "true_label": "legit",
+        "scam_probability": 0.9206349206349206
+      },
+      {
+        "text": "news from etv it ' s the building guy ! due to popular demand , we have put the latest segments of \" the building guy \" on ip - tv . click the start button on your task bar , then click programs and business applications . next , click ip - tv viewer to launch the program and double - click \" the building guy \" in the ",
+        "true_label": "legit",
+        "scam_probability": 0.5625
+      },
+      {
+        "text": "renewal notice for your domain name ( s ) dear register . com subscriber , the domain name ( s ) listed below will expire on : wed , aug 08 , 2001 . register . com offers the following renewal features : 1 - quick renew , the easy renewal feature you can use at any time or 2 - saferenew ( tm ) , our automatic renewal s",
+        "true_label": "legit",
+        "scam_probability": 0.9206349206349206
+      },
+      {
+        "text": "IN THIS ISSUE:01. Secure IE 02. Disk cleanup on XP 03. Thanks but no thanks 04. Mouseless way home 05. Kartoo 06. XP time feature 07. Leaf Peeper Alert 08. Saving scraps 09. Quick access 10. Don't believe your emailAnd What's Coming Up Next Week in NNT Premium01. SECURE IE. For the past month or so, our Software Review",
+        "true_label": "legit",
+        "scam_probability": 0.9206349206349206
+      },
+      {
+        "text": "WinXPnewsâ„¢a:link {color: #b04040; font-weight: bold;} a:visited {color: #804040; font-weight: bold;} a:active {color: #ff0000; font-weight: bold;} a:hover {color: #ff0000; font-weight: bold;} WinXPnewsâ„¢ E-Zine Tue, Jul 9, 2002 (Vol. 2, 27 - Issue 33) Feel free to forward this newsletter to other WinXP enthusiasts. ",
+        "true_label": "legit",
+        "scam_probability": 0.9915254237288136
+      },
+      {
+        "text": "summer offer bhala , i double checked with hr , and the offer you received is in line with what we are offering to other graduate level summer interns . if you have better offers , i certainly wouldn ' t hold it against you for taking them over what we are offering , but we can ' t really justify raising the offer at t",
+        "true_label": "legit",
+        "scam_probability": 0.5625
+      },
+      {
+        "text": "We have extended our Free seat sale until Thursday 21st November For details see http://www.ryanair.com***************************************************************************To celebrate the extension of our free seat sale our call card provider has Slashed rates and is now offering additional call credit for free.",
+        "true_label": "legit",
+        "scam_probability": 0.9206349206349206
+      },
+      {
+        "text": "re : louise kitchen - fortune 50 - no . 17 so louise - you are almost as important as oprah was last year . does this mean you wil be holding talk shows for troubled traders ? m - - - - - original message - - - - - from : scrimshaw , matthew sent : 02 october 2001 16 : 10 to : kitchen , louise cc : romano , marcello su",
+        "true_label": "legit",
+        "scam_probability": 0.5625
+      },
+      {
+        "text": "aol instant messenger reconfirmation thank you for registering for the aol instant messenger ( sm ) service ! your registration for screen name dfarmer 770 has been received . you are now one step away from being able to : * communicate instantly - - it ' s fast , easy , fun and free ! * create your own buddy list ( r ",
+        "true_label": "legit",
+        "scam_probability": 0.9787234042553191
+      },
+      {
+        "text": "Reza B'Far (eBuilt) wrote: > problems.... Why do most computer scientists insist on solving the > same problems over and over again when there are some many more > important and interesting problems (high level) to be solved ?????Amen!Doing it in an (unecessarily) harder way does NOT make you more of a man (or less of ",
+        "true_label": "legit",
+        "scam_probability": 0.5625
+      }
+    ],
+    "false_negatives": [
+      {
+        "text": "we will guide you thru all of the answers to your questions about laser vision correction . there ' s a good chance you could throw your glasses and contacts away . information for you now . tuaujryt",
+        "true_label": "scam",
+        "scam_probability": 0.17391304347826086
+      },
+      {
+        "text": "what ' s going on hi u . this is sarah gal . where have you been hiding ? if you want to hang out and talk some more i would sure like too . hey check out these new pictures of me i just got taken . have a good one . http : / / mmjx . sakarsucks . com / sal 6 / martina sonant deprecatory boogie northampton .",
+        "true_label": "scam",
+        "scam_probability": 0.17391304347826086
+      },
+      {
+        "text": "<phone> between 10am-7pm Cost 10p",
+        "true_label": "scam",
+        "scam_probability": 0.07142857142857142
+      },
+      {
+        "text": "Got what it takes 2 take part in the WRC Rally in Oz? U can with Lucozade Energy! Text RALLY LE to 61200 (25p), see packs or lucozade.co.uk/wrc & itcould be u!",
+        "true_label": "scam",
+        "scam_probability": 0.02631578947368421
+      },
+      {
+        "text": "hey baby : ) evening , landlord : ) o dabo",
+        "true_label": "scam",
+        "scam_probability": 0.037037037037037035
+      },
+      {
+        "text": "in attention of pr department in attention of pr department , i ` m interested in your company owing to its reputation and the perspectives of a future carreer , given the correspondence between your demands and my personal motivations . i attach a cv from which you can form an opinion about my qualifications and exper",
+        "true_label": "scam",
+        "scam_probability": 0.1
+      },
+      {
+        "text": "fwd : ever encountered in another author , and so in spots , it is tough and heart , and in tremendous quantity , and it was to heal that i",
+        "true_label": "scam",
+        "scam_probability": 0.07142857142857142
+      },
+      {
+        "text": "carry bawek arly buczek",
+        "true_label": "scam",
+        "scam_probability": 0.037037037037037035
+      },
+      {
+        "text": "ROMCAPspam Everyone around should be responding well to your presence since you are so warm and outgoing. You are bringing in a real breath of sunshine.",
+        "true_label": "scam",
+        "scam_probability": 0.17391304347826086
+      },
+      {
+        "text": "service cancellation as per phone conversation , please cancel my service as of 8 / 8 / 05 . my customer id number is 1302 should you need to contact me in person regarding this matter please call ken or charlotte steury at <phone> . thank - you ! charlotte ken steury - abr , crs , e - pro , grireal estate ' s \" inform",
+        "true_label": "scam",
+        "scam_probability": 0.17391304347826086
+      },
+      {
+        "text": "important - pictures wil | ruin your marriage qult minnesota , which can clinch a wild - card playoff spot with a loss by either carolina or st . louis this weekend , appeared on its way to retaking the lead . but a holding penalty on birk - - the vikings were flagged nine times for 78 yards - - wiped out a 16 - yard r",
+        "true_label": "scam",
+        "scam_probability": 0.07142857142857142
+      },
+      {
+        "text": "Hey, I just wanted to tell you about a GREAT website. http://www.metrojokes.com Features lots of jokes! Extremly unique features and classified in categories. I appriciate your time.Thank you",
+        "true_label": "scam",
+        "scam_probability": 0.07142857142857142
+      },
+      {
+        "text": "re : our offer i liked him , and he returned the liking well no msg during some lulls of the wind and sea , i fancied i heard several times vague sounds , a sort of fugitive harmony produced by words of command ; and , indeed , unless this shoal had a machine in its stomach , how could it change its position with such ",
+        "true_label": "scam",
+        "scam_probability": 0.07142857142857142
+      },
+      {
+        "text": "re : lvoely bitch swapping seemn do you mind ? : ) ) ) k ' an ben sini",
+        "true_label": "scam",
+        "scam_probability": 0.1
+      },
+      {
+        "text": "NEW PRODUCT ANNOUNCEMENTFrom: OUTSOURCE ENG.& MFG. INC. Sir/Madam;This note is to inform you of new watchdog board technology for maintaining continuous unattended operation of PC/Servers etc. that we have released for distribution. We are proud to announce Watchdog Control Center featuring MAM (Multiple Applications M",
+        "true_label": "scam",
+        "scam_probability": 0.037037037037037035
+      },
+      {
+        "text": "Reminder: You have not downloaded the content you have already paid for. Goto http://doit. mymoby. tv/ to collect your content.",
+        "true_label": "scam",
+        "scam_probability": 0.1
+      },
+      {
+        "text": "how are ya ? hey , how ya been ? long time no see .",
+        "true_label": "scam",
+        "scam_probability": 0.1
+      },
+      {
+        "text": "4623",
+        "true_label": "scam",
+        "scam_probability": 0.02631578947368421
+      },
+      {
+        "text": "j . lopez sold her home at graand ! laptops to buy !",
+        "true_label": "scam",
+        "scam_probability": 0.1
+      },
+      {
+        "text": "Hi its LUCY Hubby at meetins all day Fri & I will B alone at hotel U fancy cumin over? Pls leave msg 2day <phone> Lucy x Calls£1/minMobsmoreLKPOBOX177HP51FL",
+        "true_label": "scam",
+        "scam_probability": 0.17391304347826086
+      }
+    ]
+  },
+  "artifacts": [
+    "ml\\nlp\\artifacts\\nlp_message_detector.joblib"
+  ]
+}

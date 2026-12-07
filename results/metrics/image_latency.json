@@ -1,0 +1,8 @@
+{
+  "device": "cpu",
+  "samples": 30,
+  "includes_heatmap": true,
+  "mean_ms": 155.52104333425328,
+  "median_ms": 147.31890000257408,
+  "p95_ms": 198.89784000042707
+}

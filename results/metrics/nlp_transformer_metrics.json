@@ -1,0 +1,279 @@
+{
+  "date": "2026-10-09",
+  "model": "DistilBERT two-head fine-tune",
+  "backbone": "distilbert/distilbert-base-uncased",
+  "device": "cpu",
+  "seed": 41,
+  "epochs_requested": 2,
+  "epochs_run": 2,
+  "batch_size": 16,
+  "max_length": 96,
+  "train_limit": 1200,
+  "validation_limit": 400,
+  "test_limit": "full held-out split",
+  "train_rows": 1200,
+  "validation_rows": 400,
+  "test_rows": 4332,
+  "category_labels": [
+    "account-verification",
+    "delivery",
+    "financial/banking",
+    "impersonation",
+    "investment",
+    "job",
+    "other",
+    "phishing",
+    "prize/lottery"
+  ],
+  "epoch_history": [
+    {
+      "epoch": 1,
+      "train_loss": 1.4941315825780233,
+      "validation_loss": 1.1294741842150688,
+      "validation_f1_macro": 0.9033553803871825
+    },
+    {
+      "epoch": 2,
+      "train_loss": 1.0012126632531484,
+      "validation_loss": 1.0758248913288115,
+      "validation_f1_macro": 0.923523428597649
+    }
+  ],
+  "training_seconds": 673.4726914000021,
+  "binary_metrics": {
+    "accuracy": 0.9395198522622346,
+    "precision_macro": 0.9407005255936229,
+    "recall_macro": 0.9133484347717873,
+    "f1_macro": 0.9255594336613049,
+    "roc_auc": 0.979747683313623,
+    "pr_auc": 0.9627877108439958,
+    "per_class": {
+      "legit": {
+        "precision": 0.9381508362259388,
+        "recall": 0.9782823297137216,
+        "f1-score": 0.9577963917525774,
+        "support": 3039.0
+      },
+      "scam": {
+        "precision": 0.943250214961307,
+        "recall": 0.848414539829853,
+        "f1-score": 0.8933224755700325,
+        "support": 1293.0
+      }
+    },
+    "confusion_matrix": [
+      [
+        2973,
+        66
+      ],
+      [
+        196,
+        1097
+      ]
+    ],
+    "false_positive_count": 66,
+    "false_negative_count": 196,
+    "threshold": 0.5,
+    "brier_score": 0.04664954845406481,
+    "calibration": "Raw softmax; uncalibrated DistilBERT is comparison-only"
+  },
+  "category_metrics": {
+    "accuracy": 0.48491879350348027,
+    "precision_macro": 0.31374756192735753,
+    "recall_macro": 0.2561009468463165,
+    "f1_macro": 0.2407088748056906,
+    "roc_auc_macro_ovr": 0.65122194709252,
+    "pr_auc_macro": 0.2667914034893182,
+    "labels": [
+      "account-verification",
+      "delivery",
+      "financial/banking",
+      "impersonation",
+      "investment",
+      "job",
+      "other",
+      "phishing",
+      "prize/lottery"
+    ],
+    "confusion_matrix": [
+      [
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        2,
+        0,
+        0
+      ],
+      [
+        0,
+        9,
+        0,
+        0,
+        0,
+        0,
+        27,
+        16,
+        0
+      ],
+      [
+        0,
+        9,
+        71,
+        0,
+        11,
+        0,
+        35,
+        59,
+        1
+      ],
+      [
+        0,
+        0,
+        3,
+        0,
+        2,
+        0,
+        9,
+        9,
+        0
+      ],
+      [
+        0,
+        1,
+        7,
+        0,
+        23,
+        0,
+        14,
+        8,
+        0
+      ],
+      [
+        0,
+        5,
+        5,
+        0,
+        1,
+        0,
+        7,
+        3,
+        0
+      ],
+      [
+        0,
+        34,
+        40,
+        0,
+        3,
+        0,
+        462,
+        231,
+        1
+      ],
+      [
+        0,
+        3,
+        7,
+        0,
+        0,
+        0,
+        23,
+        48,
+        2
+      ],
+      [
+        0,
+        3,
+        4,
+        0,
+        3,
+        0,
+        48,
+        29,
+        14
+      ]
+    ],
+    "per_class": {
+      "account-verification": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 3.0,
+        "roc_auc": 0.1904392764857881,
+        "pr_auc": 0.0018269509539697232
+      },
+      "delivery": {
+        "precision": 0.140625,
+        "recall": 0.17307692307692307,
+        "f1-score": 0.15517241379310345,
+        "support": 52.0,
+        "roc_auc": 0.7666119134692866,
+        "pr_auc": 0.2150945569208454
+      },
+      "financial/banking": {
+        "precision": 0.5144927536231884,
+        "recall": 0.3817204301075269,
+        "f1-score": 0.4382716049382716,
+        "support": 186.0,
+        "roc_auc": 0.7557867334945751,
+        "pr_auc": 0.4581616475286523
+      },
+      "impersonation": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 23.0,
+        "roc_auc": 0.5512495720643615,
+        "pr_auc": 0.034457609476100534
+      },
+      "investment": {
+        "precision": 0.5348837209302325,
+        "recall": 0.4339622641509434,
+        "f1-score": 0.4791666666666667,
+        "support": 53.0,
+        "roc_auc": 0.8469872185027388,
+        "pr_auc": 0.4376858055814946
+      },
+      "job": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 21.0,
+        "roc_auc": 0.7170934411500449,
+        "pr_auc": 0.04121729488488671
+      },
+      "other": {
+        "precision": 0.7368421052631579,
+        "recall": 0.5992217898832685,
+        "f1-score": 0.6609442060085837,
+        "support": 771.0,
+        "roc_auc": 0.7200977980529839,
+        "pr_auc": 0.7795205949911147
+      },
+      "phishing": {
+        "precision": 0.11910669975186104,
+        "recall": 0.5783132530120482,
+        "f1-score": 0.19753086419753085,
+        "support": 83.0,
+        "roc_auc": 0.6808125062232402,
+        "pr_auc": 0.13921084787691965
+      },
+      "prize/lottery": {
+        "precision": 0.7777777777777778,
+        "recall": 0.13861386138613863,
+        "f1-score": 0.23529411764705882,
+        "support": 101.0,
+        "roc_auc": 0.6319190643896604,
+        "pr_auc": 0.2939473231898798
+      }
+    },
+    "test_scam_rows": 1293
+  },
+  "limitations": "CPU subset; uncased English backbone; one source-mixed random split; rule-generated category labels; not calibrated; not robustly multilingual.",
+  "artifact": "ml\\nlp\\artifacts\\distilbert_two_head",
+  "test_scam_rows": 1293,
+  "test_evaluation_seconds": 303.9798479000019
+}

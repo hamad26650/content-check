@@ -1,0 +1,23 @@
+﻿.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.env
+.env.*
+!.env.example
+node_modules/
+dist/
+coverage/
+data/raw/**
+data/processed/**
+!data/raw/.gitkeep
+!data/processed/.gitkeep
+backend/*.db
+backend/*.sqlite
+backend/*.sqlite3
+frontend/test-results/
+frontend/playwright-report/
+# Temporary report render previews are QA artifacts; only the final DOCX/PDF are tracked.
+report/output/*.png

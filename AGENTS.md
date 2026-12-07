@@ -1,0 +1,10 @@
+﻿# Permanent project rules
+
+1. **Autonomy:** Complete each task fully. Run, test, and fix errors. Never leave TODOs or stubs.
+2. **Honesty:** Never invent metrics, datasets, citations, or results. Every number shown in the UI or report must come from a real run saved under `results/` as JSON/CSV. If a dataset, internet access, or compute resource is unavailable, implement the closest honest alternative, record the limitation in `DECISIONS.md`, and continue.
+3. **Names and wording:** Do not write university names, person names, supervisor names, or the prohibited project-stage phrase anywhere in code, UI, docs, or reports. Use `[Student Name]`, `[Student ID]`, `[Supervisor]`, `[University]`, and `[Semester-Year]` as placeholders where needed.
+4. **Visual identity:** Use red-orange `#E8420F` (primary), dark red-orange `#B8330A` (hover/pressed), deep navy `#163A52` (trust and secondary interface accent), black `#0A0A0A`, white `#FFFFFF`, and neutral greys `#F3F3F3`, `#D9D9D9`, `#6B6B6B` for borders and secondary text. No gradients, glass effects, blur, neon glow, or UI emoji. Use flat, sharp layouts, generous whitespace, Inter body text, and a bold grotesk such as Space Grotesk for headings. Motion must be subtle. Risk labels must use shapes/labels as well as color: Very Low/Low black and grey, Moderate orange, High/Very High red-orange.
+5. **Privacy:** Process uploads in memory or temporary files and delete them immediately. Store nothing unless the user explicitly chooses Save. Show a privacy note in the UI.
+6. **Code quality:** Python 3.11+, type hints, ruff-clean code, pytest tests, clear modules, and pinned requirements. Frontend uses React, TypeScript, Vite, and Tailwind CSS. Backend uses FastAPI.
+7. **Compute awareness:** Detect GPU; without one, use small subsets, lightweight models, and fewer epochs, and document this.
+8. **After each task:** Update `PROGRESS.md` with work, files, commands, result paths, and a `DONE` marker. Commit with a clear message and print a short summary.

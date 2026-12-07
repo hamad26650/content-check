@@ -1,0 +1,28 @@
+﻿@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light;
+  --color-primary: #E8420F;
+  --color-pressed: #B8330A;
+  --color-navy: #163A52;
+  --color-ink: #0A0A0A;
+  --color-paper: #FFFFFF;
+  --color-grey-50: #F3F3F3;
+  --color-grey-200: #D9D9D9;
+  --color-grey-600: #6B6B6B;
+  --space-unit: 4px;
+  font-family: Inter, sans-serif;
+  color: var(--color-ink);
+  background: var(--color-paper);
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+body { margin: 0; min-width: 320px; }
+button, input, textarea, select { font: inherit; }
+button { cursor: pointer; }
+:focus-visible { outline: 2px solid var(--color-ink); outline-offset: 2px; }
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { scroll-behavior: auto !important; animation-duration: 0.01ms !important; transition-duration: 0.01ms !important; }
+}

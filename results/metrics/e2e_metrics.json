@@ -1,0 +1,27 @@
+{
+  "case_count": 64,
+  "completed_cases": 64,
+  "failed_cases": 0,
+  "seed": 41,
+  "case_source": "Synthetic messages/screenshots and labeled images from the held-out test partition; phishing/benign URLs are fixed synthetic examples.",
+  "classification": "Elevated means API risk level Moderate/High/Very High (overall score > 40); lower means Very Low/Low.",
+  "accuracy": 0.640625,
+  "macro_f1": 0.6362737830491723,
+  "risk_f1": 0.676056338028169,
+  "confusion_matrix_labels": [
+    "lower",
+    "elevated"
+  ],
+  "confusion_matrix": [
+    [
+      17,
+      15
+    ],
+    [
+      8,
+      24
+    ]
+  ],
+  "mean_latency_ms": 843.37546875,
+  "note": "End-to-end local API scenario evaluation, not an independent population validation. Source image labels follow the saved held-out image manifest."
+}

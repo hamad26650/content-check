@@ -1,0 +1,15 @@
+{
+  "scope": "Local test app only; no external targets, live URLs, or third-party systems were attacked.",
+  "tests": [
+    {"test": "oversized image upload (>15 MiB)", "result": "PASS", "observed": "HTTP 413 FILE_TOO_LARGE"},
+    {"test": "declared MIME mismatch", "result": "PASS", "observed": "HTTP 415 MIME_MISMATCH"},
+    {"test": "corrupt image bytes", "result": "PASS", "observed": "HTTP 400 INVALID_IMAGE"},
+    {"test": "decompression bomb dimensions", "result": "PASS", "observed": "HTTP 413 PIXEL_LIMIT"},
+    {"test": "oversized text field", "result": "PASS", "observed": "HTTP 422 structured validation error"},
+    {"test": "path traversal upload filename", "result": "PASS", "observed": "HTTP 200; sanitized basename used without path access"},
+    {"test": "HTML/script, SQL-like, template-like text injection", "result": "PASS", "observed": "HTTP 200 ordinary risk result; no execution or server error"},
+    {"test": "rate limit at one request per minute", "result": "PASS", "observed": "second request HTTP 429 RATE_LIMITED with request ID"}
+  ],
+  "evidence": "backend/tests/test_api.py test_upload_security_checks, test_text_injection_strings_are_processed_as_plain_text, test_rate_limit_has_structured_error_and_request_id; 47-test pytest suite passed.",
+  "limitations": ["Rate limiting is process-local and is not a distributed gateway control.", "Upload size checks run on local validation paths; this is not a penetration test or independent security audit."]
+}

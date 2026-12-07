@@ -1,0 +1,15 @@
+{
+  "screenshots": "Screenshots/QA/",
+  "viewport_sizes": ["1920x1080", "1366x768", "390x844"],
+  "routes_per_viewport": ["/", "/analyze", "/results", "/insights", "/about", "/demo", "/history", "not-found"],
+  "route_viewport_combinations": 24,
+  "playwright_status": "PASS",
+  "horizontal_overflow_failures": 0,
+  "palette_audit": "PASS; only approved palette hex colors found in frontend source; #FFF shorthand is white.",
+  "visual_effect_audit": "PASS; no gradient, box-shadow, or blur filter declarations found in frontend source.",
+  "favicon": "frontend/public/favicon.svg",
+  "document_title": "Content Check — Before You Trust It, Check It.",
+  "lighthouse_accessibility_score": 1.0,
+  "lighthouse_artifact": "results/metrics/lighthouse_accessibility.json",
+  "note": "Accessibility score is the previously saved Task 8 Lighthouse run. The Task 9 Playwright sweep checked visibility and horizontal overflow, not a new Lighthouse run at each viewport."
+}

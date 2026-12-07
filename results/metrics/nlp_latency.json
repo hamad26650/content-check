@@ -1,0 +1,20 @@
+{
+  "date": "2026-10-09",
+  "platform": "Windows-10-10.0.26200-SP0",
+  "python": "3.11.9",
+  "cpu_count_logical": 8,
+  "sample_count": 30,
+  "explanation_samples_per_call": 50,
+  "cold_first_call_ms": 32.6558999986446,
+  "warm_mean_ms": 84.96275862113367,
+  "warm_median_ms": 52.61630000313744,
+  "warm_p95_ms": 234.9551200015411,
+  "latency_includes": [
+    "TF-IDF inference",
+    "isotonic calibration",
+    "category inference",
+    "rule signals",
+    "LIME local explanations"
+  ],
+  "test_messages_only": true
+}

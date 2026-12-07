@@ -1,0 +1,35 @@
+{
+  "checked_at_utc": "2026-10-09T13:43:00.175528+00:00",
+  "python": {
+    "version": "3.11.9 (tags/v3.11.9:de54cf5, Apr  2 2024, 10:12:12) [MSC v.1938 64 bit (AMD64)]",
+    "executable": "C:\\Users\\alira\\Downloads\\freelance project with web\\Project U. A. E\\.venv\\Scripts\\python.exe",
+    "supported": true
+  },
+  "gpu_cuda": {
+    "available": false,
+    "cuda_version": null,
+    "device": null,
+    "detected_by": "torch"
+  },
+  "disk_bytes": {
+    "total": 288515682304,
+    "used": 249517903872,
+    "free": 38997778432
+  },
+  "internet": {
+    "available": true,
+    "status": 200,
+    "host": "pypi.org"
+  },
+  "kaggle_credentials": {
+    "available": false
+  },
+  "tesseract": {
+    "available": false,
+    "executable": null
+  },
+  "ocr_fallback": {
+    "available": true,
+    "method": "RapidOCR with ONNX Runtime CPU inference"
+  }
+}

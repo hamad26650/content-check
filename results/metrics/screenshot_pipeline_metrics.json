@@ -1,0 +1,23 @@
+{
+  "fixture_count": 24,
+  "synthetic_only": true,
+  "cer_mean": 0.4918115268084022,
+  "wer_mean": 0.40894175269175265,
+  "url_positive_fixtures": 8,
+  "url_reference_count": 8,
+  "url_predicted_count": 8,
+  "url_precision": 1.0,
+  "url_recall": 1.0,
+  "pipeline_success_rate": 1.0,
+  "by_variant": {
+    "blurred": {
+      "cer": 1.0269376803751804
+    },
+    "rotated": {
+      "cer": 0.3235323680705363
+    },
+    "clear": {
+      "cer": 0.12496453197948977
+    }
+  }
+}

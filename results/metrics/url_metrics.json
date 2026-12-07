@@ -1,0 +1,188 @@
+{
+  "comparison": [
+    {
+      "model": "Logistic Regression",
+      "group_cv_f1_mean": 0.9381442050225687,
+      "group_cv_f1_std": 0.01575379526405296,
+      "group_cv_pr_auc_mean": 0.9826170516478792,
+      "group_cv_pr_auc_std": 0.005454204671859609,
+      "group_cv_seconds": 1.2703771000014967,
+      "accuracy": 0.9406816692156434,
+      "precision": 0.9782064128256514,
+      "recall": 0.8954368264159597,
+      "f1": 0.9349934155393271,
+      "roc_auc": 0.9756058095797631,
+      "pr_auc": 0.9809953769192903,
+      "confusion_matrix": [
+        [
+          28236,
+          522
+        ],
+        [
+          2736,
+          23430
+        ]
+      ]
+    },
+    {
+      "model": "Random Forest",
+      "group_cv_f1_mean": 0.94204099494852,
+      "group_cv_f1_std": 0.016073042845868524,
+      "group_cv_pr_auc_mean": 0.983713124562685,
+      "group_cv_pr_auc_std": 0.006292424065109466,
+      "group_cv_seconds": 6.325558800002909,
+      "accuracy": 0.9450695506518098,
+      "precision": 0.9712552420504051,
+      "recall": 0.9116792784529543,
+      "f1": 0.9405247698464329,
+      "roc_auc": 0.9780337226960915,
+      "pr_auc": 0.9825191410170163,
+      "confusion_matrix": [
+        [
+          28052,
+          706
+        ],
+        [
+          2311,
+          23855
+        ]
+      ]
+    },
+    {
+      "model": "XGBoost",
+      "group_cv_f1_mean": 0.94367133645204,
+      "group_cv_f1_std": 0.015227556637516555,
+      "group_cv_pr_auc_mean": 0.98448490828315,
+      "group_cv_pr_auc_std": 0.00627520566873525,
+      "group_cv_seconds": 2.559399799996754,
+      "accuracy": 0.9465443157818076,
+      "precision": 0.9782590793049494,
+      "recall": 0.907972177635099,
+      "f1": 0.9418060730991834,
+      "roc_auc": 0.9794745548327048,
+      "pr_auc": 0.983753028503088,
+      "confusion_matrix": [
+        [
+          28230,
+          528
+        ],
+        [
+          2408,
+          23758
+        ]
+      ]
+    },
+    {
+      "model": "LightGBM",
+      "group_cv_f1_mean": 0.9433920894799085,
+      "group_cv_f1_std": 0.01674104996021035,
+      "group_cv_pr_auc_mean": 0.984310638312417,
+      "group_cv_pr_auc_std": 0.006115307301358575,
+      "group_cv_seconds": 2.629754399997182,
+      "accuracy": 0.9464350739203262,
+      "precision": 0.9755508231632403,
+      "recall": 0.9103798822899947,
+      "f1": 0.9418393167800095,
+      "roc_auc": 0.9793456959069581,
+      "pr_auc": 0.9836510208020464,
+      "confusion_matrix": [
+        [
+          28161,
+          597
+        ],
+        [
+          2345,
+          23821
+        ]
+      ]
+    }
+  ],
+  "selected": {
+    "accuracy": 0.9463986599664992,
+    "precision": 0.981265025283926,
+    "recall": 0.9047619047619048,
+    "f1": 0.9414618627217053,
+    "roc_auc": 0.9793726925721853,
+    "pr_auc": 0.9822422392050263,
+    "confusion_matrix": [
+      [
+        28306,
+        452
+      ],
+      [
+        2492,
+        23674
+      ]
+    ],
+    "model": "XGBoost",
+    "calibration": "isotonic; separate registered-domain calibration subset",
+    "test_brier_score": 0.042524338206963955,
+    "calibration_subset_brier_score": 0.03560052039560512,
+    "raw_probability_metrics": {
+      "accuracy": 0.9465443157818076,
+      "precision": 0.9782590793049494,
+      "recall": 0.907972177635099,
+      "f1": 0.9418060730991834,
+      "roc_auc": 0.9794745548327048,
+      "pr_auc": 0.983753028503088,
+      "confusion_matrix": [
+        [
+          28230,
+          528
+        ],
+        [
+          2408,
+          23758
+        ]
+      ]
+    },
+    "train_rows_sampled": 60000,
+    "train_fit_rows": 48611,
+    "calibration_rows": 11389,
+    "test_rows": 54924,
+    "registered_domain_overlap": 0,
+    "group_cv_folds": 3,
+    "seed": 41,
+    "leakage_sanity": {
+      "random_row_split": {
+        "accuracy": 0.9492666666666667,
+        "precision": 0.9786901548515414,
+        "recall": 0.9185333333333333,
+        "f1": 0.9476580232478162,
+        "roc_auc": 0.9816168888888888,
+        "pr_auc": 0.9863279665629818,
+        "confusion_matrix": [
+          [
+            7350,
+            150
+          ],
+          [
+            611,
+            6889
+          ]
+        ]
+      },
+      "domain_grouped_test": {
+        "accuracy": 0.9463986599664992,
+        "precision": 0.981265025283926,
+        "recall": 0.9047619047619048,
+        "f1": 0.9414618627217053,
+        "roc_auc": 0.9793726925721853,
+        "pr_auc": 0.9822422392050263,
+        "confusion_matrix": [
+          [
+            28306,
+            452
+          ],
+          [
+            2492,
+            23674
+          ]
+        ]
+      },
+      "random_minus_domain_f1": 0.006196160526110939,
+      "random_split_shared_domains": 747,
+      "interpretation": "Random-row split is an intentionally optimistic leakage diagnostic; same registered domains may appear in both partitions."
+    }
+  }
+}
